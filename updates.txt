@@ -4,10 +4,10 @@
 Name = Fatora Plus 1.0.1
 ProductVersion = 1.0.1.0
 URL = https://github.com/Abdulghani99I/Fatora-Plus-Public/releases/download/v1.0.1/FatoraPlus-Update.exe
-Size = 238385045
+Size = 238385042
 ReleaseDate = 11/12/2026
-SHA256 = FC0505D4AB04B39D8D5B4928BA7D42783E34B4C355C100C8A3E0AFB5483E01DE
-MD5 = 83578e64c76c247cc2067b7a6fd03c45
+SHA256 = 63FB477C5BC9F57444C0AC5B7641500AB4B58AF41F1BAD3C63785D49E992911B
+MD5 = 79e740b7e26295df8e57014169f9ee2d
 ServerFileName = FatoraPlus-Update.exe
 RegistryKey = HKUD\Software\Fatora\Fatora Plus\Version
 Version = 1.0.1.0
