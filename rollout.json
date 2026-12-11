@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "audience": "selected",
+  "version": "1.0.1",
+  "audience": "all",
   "installIds": [],
   "minimum": "",
-  "notes": ""
+  "notes": "ترتيب جديد لازرار الشاشة الرئيسية."
 }
